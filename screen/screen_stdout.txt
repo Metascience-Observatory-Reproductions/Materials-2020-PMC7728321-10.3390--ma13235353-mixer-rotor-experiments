@@ -1,3 +1,3 @@
-3 files -> /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.3390--ma13235353/PMC7728321-mixer-rotor-experiments/screen/out with 1 workers (GPU) (deep)
-  HIT tier 1: /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.3390--ma13235353/PMC7728321-mixer-rotor-experiments/screen/table6_density_carbon_black.csv
+3 files -> /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.3390--ma13235353/Materials-2020-PMC7728321-10.3390--ma13235353-mixer-rotor-experiments/screen/out with 1 workers (GPU) (deep)
+  HIT tier 1: /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.3390--ma13235353/Materials-2020-PMC7728321-10.3390--ma13235353-mixer-rotor-experiments/screen/table6_density_carbon_black.csv
 [    4.7s] 3/3 clean=2, tier 1=1
